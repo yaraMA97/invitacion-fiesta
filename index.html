@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación a la Fiesta 🎉</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f8c8dc, #e6d9ff);
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 { text-align: center; }
+    button {
+      margin-top: 5px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>🎉 ¡Estás invitado! 🎉</h1>
+
+  <p><strong>📅 Fecha:</strong> 20 de abril</p>
+  <p><strong>⏰ Hora:</strong> 5:00 PM</p>
+  <p><strong>📍 Dirección:</strong> Calle Fiesta #123</p>
+
+  <h2>🎁 Lista de regalos</h2>
+  <ul>
+    <li>Muñeca <button onclick="this.parentElement.remove()">Elegir</button></li>
+    <li>Rompecabezas <button onclick="this.parentElement.remove()">Elegir</button></li>
+    <li>Libro para colorear <button onclick="this.parentElement.remove()">Elegir</button></li>
+    <li>Juego de mesa <button onclick="this.parentElement.remove()">Elegir</button></li>
+  </ul>
+
+  <p style="font-size: 0.9em; color: gray;">
+    Cuando alguien elige un regalo, desaparece de la lista 💕
+  </p>
+</div>
+
+</body>
+</html>
